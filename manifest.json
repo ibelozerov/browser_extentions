@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Ссылки на видео",
+  "version": "1.1.2",
+  "description": "Находит видео и потоки на открытой странице.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "clipboardWrite",
+    "downloads",
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "devtools_page": "devtools.html",
+  "background": {
+    "service_worker": "download.js"
+  },
+  "optional_host_permissions": [
+    "https://runtime.strm.yandex.ru/*"
+  ]
+}
